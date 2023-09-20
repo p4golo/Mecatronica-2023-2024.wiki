@@ -1,1 +1,8 @@
-Welcome to the Mecatronica-2023-2024 wiki!
+# Mi wiki
+
+Esto es una prueba de mi wiki
+
+## Esto es un apartado h2
+
+Este texto esta en **negrita**  
+
