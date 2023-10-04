@@ -1,9 +1,7 @@
-# Mi wiki
+# Wiki para la asignaturas de Mecatrónica
 
-Esto es una prueba de mi wiki
+## Un poco sobre mi
 
-## Esto es un apartado h2
-
-Este texto esta en **negrita**  
+Soy Francisco Gómez López, estudiante de 4º de Ingeniería Robótica Software en la universidad Rey Juan Carlos. En esta wiki iremos plasmando el progreso en la asignatura Mecatrónica.  
  
 
