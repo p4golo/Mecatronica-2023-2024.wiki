@@ -29,11 +29,11 @@ Ahora vamos a ver varios ejemplos que hice para practicar todo lo aprendido:
 
 - Figuras rollo mosaico:
 
-![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/figurasgeometricas)
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/figurasgeometricas.svg)
 
 - Figuras con bordes redondos:
 
-![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/redondos)
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/redondos.svg)
 
 - Figuras de Tetris:
 
@@ -41,4 +41,4 @@ Ahora vamos a ver varios ejemplos que hice para practicar todo lo aprendido:
 
 - Pikachu que ha salido algo regular:
 
-![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/pikachu)
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/pikachu.svg)
