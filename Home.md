@@ -1,4 +1,4 @@
-# Wiki para la asignaturas de Mecatrónica
+# Wiki Mecatrónica 2023/2024
 
 ## Un poco sobre mi
 
@@ -14,3 +14,31 @@ Ahora vamos a ver varios ejemplos que hice para practicar todo lo aprendido:
 - Uso del lenguaje SVG para crear dos círculos:
 
 ![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/ex1.svg)
+
+- Dibujo de un robot un poco cutre con rectángulos:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/cutrebot.svg)
+
+- Aqui unas cadenas hechas con rectángulos:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/cadeslabrect.svg)
+
+- Cadenas redondeadas y sin relleno:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/cadeslabred.svg)
+
+- Figuras rollo mosaico:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/figurasgeometricas)
+
+- Figuras con bordes redondos:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/redondos)
+
+- Figuras de Tetris:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/tetris.svg)
+
+- Pikachu que ha salido algo regular:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/pikachu)
