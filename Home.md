@@ -50,3 +50,18 @@ En esta sesión hemos aprendido el uso baśico de un software de diseño 3D como
 - 3 vistas de una figura:
 
 ![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L3/vistas.png)
+
+- Rotaciones y translaciones:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L3/rotaciones.png)
+
+- Nuestra primera figura con cortes:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L3/figura1.png)
+
+- Sostenedor de pendrives:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L3/pendrives.png)
+
+
+
