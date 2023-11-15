@@ -42,3 +42,11 @@ Ahora vamos a ver varios ejemplos que hice para practicar todo lo aprendido:
 - Pikachu que ha salido algo regular:
 
 ![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L2-bis/pikachu.svg)
+
+## Sesión L3: Diseño 3D. Freecad
+
+En esta sesión hemos aprendido el uso baśico de un software de diseño 3D como es Freecad. Mostrando diferentes vistas de un objeto, moviendo y rotando objetos e incluso creando nuestras primeras piezas. Ahora vemos algunos ejemplos de cosas que hemos hecho:
+
+- 3 vistas de una figura:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L3/Captura de pantalla de 2023-11-15 17-45-41.png)
