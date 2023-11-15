@@ -63,5 +63,7 @@ En esta sesión hemos aprendido el uso baśico de un software de diseño 3D como
 
 ![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L3/pendrives.png)
 
+- Figura Circular:
 
 
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L3/circulos.png)
