@@ -65,5 +65,12 @@ En esta sesión hemos aprendido el uso baśico de un software de diseño 3D como
 
 - Figura Circular:
 
-
 ![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L3/circulos.png)
+
+## Sesión L4: Croquis
+
+En esta sesión hemos aprendido a crear objetos 3D tanto desde un fichero SVG como con un croquis hecho en el propio Freecad.Ahora vemos algunos ejemplos de cosas que hemos hecho:
+
+- Moneda Corazon SVG:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L4/cabezacor.png)
