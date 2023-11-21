@@ -77,7 +77,7 @@ En esta sesión hemos aprendido a crear objetos 3D tanto desde un fichero SVG co
 
 - Cabeza Robot:
 
-![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L4/cabezarobot.png)
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L4/cabeza.png)
 
 - Pieza mecánico:
 
