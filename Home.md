@@ -74,3 +74,11 @@ En esta sesión hemos aprendido a crear objetos 3D tanto desde un fichero SVG co
 - Moneda Corazon SVG:
 
 ![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L4/cabezacor.png)
+
+- Cabeza Robot:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L4/cabezarobot.png)
+
+- Pieza mecánico:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L4/pieza.png)
