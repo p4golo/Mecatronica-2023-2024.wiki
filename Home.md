@@ -82,3 +82,12 @@ En esta sesión hemos aprendido a crear objetos 3D tanto desde un fichero SVG co
 - Pieza mecánico:
 
 ![](https://github.com/p4golo/Mecatronica-2023-2024/blob/main/L4/pieza.png)
+
+
+## Ice Studio
+
+En este curso también hemos aprendido a usar Ice Studio junto a una placa Alhambra II y hemos hecho varios ejemplos para probar su uso:
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/1dc77625244dac0f7d37114b74589a2d253952f4/L6/L61.PNG)
+
+![](https://github.com/p4golo/Mecatronica-2023-2024/blob/1dc77625244dac0f7d37114b74589a2d253952f4/L6/pixel.PNG)
